@@ -1,0 +1,13 @@
+Continuamos YaguaTool, una extensión CEP de After Effects. Lee primero LEEME_PRIMERO.md, Contexto/revision-impeccable.md y Version_3.1.4.1/README_original.md de esta carpeta.
+
+Hay una copia extraída de la 3.1.4 y un ZIP de la 3.1.4.1. La 3.1.4.1 restaura el motor 3.1.4, elimina consultas periódicas a AE, usa sincronización manual y genera «Yaguano» en los 33 originales nativos. Compara ambas antes de editar; evita reintroducir el motor experimental de 3.1.5/3.1.6.
+
+La revisión visual está terminada; la implementación visual está pendiente. Mi última elección fue mejorar «Aplicar», navegación y estado, LIMITANDO LOS CAMBIOS A LO VISUAL. Mantén el aspecto oscuro/Glass y el comportamiento actual. Mejora la prominencia de Aplicar, la señal de sección activa y el control de expansión, y la visibilidad del estado real AE/demo en paneles estrechos. Prioriza CSS, sin alterar JS/JSX, eventos, textos, orden de foco, sincronización, presets, motor ni datos. No implementes la mejora de teclado del visor ni un rediseño general.
+
+Trabaja en una copia, conserva los ZIP originales y verifica el resultado visual en 260/420/1100px, temas oscuro/claro y navegación abierta/cerrada. Comprueba integridad de los archivos funcionales. No afirmes haber probado dentro de AE si solo se verificó en navegador o mediante simulación. El informe contiene avisos automáticos que afectan a previews artísticas; no los elimines sin interpretarlos.
+
+Repositorio: https://github.com/jorge360rp-rgb/YaguaTool
+Rama histórica: codex/yaguano-ui-reference-responsive
+
+Realiza la mejora aprobada y entrega una versión revisable con el alcance visual y las pruebas claramente descritos.
+
